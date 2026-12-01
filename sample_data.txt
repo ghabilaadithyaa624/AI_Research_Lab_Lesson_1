@@ -1,0 +1,28 @@
+robots use cameras to observe the world
+small models can learn patterns from examples
+training requires data compute and evaluation
+an agent chooses tools to complete a task
+neural networks update weights during training
+machine learning begins with clear experiments
+careful benchmarks reveal hidden model failures
+transformers attend to earlier tokens in context
+tokenization maps text into discrete symbols
+an embedding turns token ids into vectors
+attention combines information across positions
+a causal mask prevents reading future tokens
+loss measures how wrong a prediction is
+gradients indicate how weights should change
+optimizers update parameters after backpropagation
+validation data tests generalization during training
+overfitting happens when training examples are memorized
+quantization trades precision for efficiency
+local inference can protect private information
+human approval matters for high risk actions
+robot motion needs sensing planning and control
+computer vision can detect moving objects
+predictive control estimates what might happen next
+repeatable experiments help compare ideas
+model evaluation should include diverse examples
+clean datasets produce more reliable experiments
+an ai laboratory tracks experiments and results
+small language models are useful learning projects
